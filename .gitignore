@@ -1,16 +1,10 @@
-# Compiled class file
+
+# Java
 *.class
-
-# Log file
 *.log
-
-# BlueJ files
 *.ctxt
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
+# Java archives
 *.jar
 *.war
 *.nar
@@ -19,6 +13,32 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Java virtual machine crash logs
 hs_err_pid*
 replay_pid*
+
+# Gradle generated files and caches
+.gradle/
+**/.gradle/
+**/build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+**/.idea/
+*.iml
+
+# Android local configuration
+local.properties
+.captures/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin generated files
+.kotlin/
+
+# macOS
+.DS_Store
+
+# Local resources - never publish
+_Resources/
